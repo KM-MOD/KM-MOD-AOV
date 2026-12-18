@@ -1,8 +1,23 @@
-strContent = Fix Reset Mod!!
-hasCancelBtn = true
-onConfirm = nil
-onCancel = 
-confirmStr = Đã hiểu
-cancelStr = Sex Gay
-titleStr = 
-isShowCloseBtn = true
+ten = input("Nhập họ tên học sinh: ")
+tuoi = int(input("Nhập tuổi: "))
+print("Bạn", ten, tuoi, "tuổi")
+
+int("12+45")       # Báo lỗi
+float(123.56)      # Không báo lỗi
+float("123,5.5")   # Báo lỗi
+
+ss = int(input("Nhập số giây: "))
+ngay = ss // 86400
+gio = ss % 86400 // 3600
+phut = ss % 3600 // 60
+giay = ss % 60
+print(ngay, "ngày", gio, "giờ", phut, "phút", giay, "giây")
+
+a = float(input("Nhập cạnh a: "))
+b = float(input("Nhập cạnh b: "))
+c = float(input("Nhập cạnh c: "))
+C = a + b + c
+p = C / 2
+S = (p*(p-a)*(p-b)*(p-c))**0.5
+print("Chu vi:", C)
+print("Diện tích:", S)
